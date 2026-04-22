@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Værside</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Været</h1>
+
+    <input type="text" id="cityInput" placeholder="Skriv by...">
+    <button onclick="getWeather()">Søk</button>
+
+    <div class="weather-box">
+        <h2 id="city"></h2>
+        <p id="temp"></p>
+        <p id="minmax"></p>
+        <p id="desc"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

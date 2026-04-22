@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("https://source.unsplash.com/1600x900/?weather") no-repeat center/cover;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 15px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.weather-box {
+    margin-top: 20px;
+}
